@@ -28,15 +28,10 @@
 
 ## 5. 커밋 기록 예시
 - Initial upload: 프로젝트 기본 구조와 학습 스크립트 업로드
-- Evaluation and tuning: 스케일링 추가로 로지스틱 회귀 성능 개선 및 결과 반영
+- load_breast_cancer 사용 및 수정: Breast Cancer Wisconsin Dataset으로 변경하고 결과 보고서 내용 반영
 
 ## 6. 실행 방법
 ```bash
 python oss_ml_assignment.py --dataset breast_cancer --model logreg
 python oss_ml_assignment.py --dataset breast_cancer --model random_forest
 ```
-
-## 7. 제출 전 확인 사항
-- PDF 파일명은 `2xxxxxxx_OSS과제_김OO.pdf` 형식으로 저장
-- PDF 본문에 GitHub 저장소 주소를 포함
-- GitHub 저장소에는 과제 branch와 `.py` 파일 commit 이력 2회 이상 남기기
